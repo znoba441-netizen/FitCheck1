@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Comment CommentText="1">
+    <Position X="5.311" Y="2.314" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="0..*">
+    <Position X="6.886" Y="2.313" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="1">
+    <Position X="3.187" Y="5.024" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="0..*">
+    <Position X="3.166" Y="6.14" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="1">
+    <Position X="5.184" Y="6.43" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="0..*">
+    <Position X="8.961" Y="6.457" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="1">
+    <Position X="9.304" Y="4.337" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="0..*">
+    <Position X="10.342" Y="4.544" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="1">
+    <Position X="5.195" Y="8.297" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="0..*">
+    <Position X="6.965" Y="8.015" Height="0.291" Width="0.7" />
+  </Comment>
+  <Class Name="FitCheck1.User">
+    <Position X="3" Y="1.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAggCAAEAABAwEAAAAAAASAAAQAAADAAA=</HashCode>
+      <FileName>User.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="ClothingItem" />
+      <Property Name="Outfit" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="FitCheck1.ClothingItem">
+    <Position X="7.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAEARAEgAAAgQCAAIgQgAAEAAgAAAAAkAAACCA=</HashCode>
+      <FileName>ClothingItem.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="OutfitItem" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="FitCheck1.Outfit">
+    <Position X="3" Y="6.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>ABAAAgAAARAEAQAAAADQAAgAACAIAAAABggAAAAAAAg=</HashCode>
+      <FileName>Outfit.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="OutfitItem" />
+      <Property Name="FitcheckAnalysis" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="FitCheck1.OutfitItem">
+    <Position X="10.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAgABAAAAAgAAAAAAFAAAAAAAAAAA=</HashCode>
+      <FileName>OutfitItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FitCheck1.FitcheckAnalysis">
+    <Position X="7.75" Y="7" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAQACEAAAAAAAgEAEABAAAAEEAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>FitCheckAnalysis.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
