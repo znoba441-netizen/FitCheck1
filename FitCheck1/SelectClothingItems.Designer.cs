@@ -199,6 +199,7 @@
             btncancel.Size = new Size(137, 42);
             btncancel.TabIndex = 37;
             btncancel.Text = "Cancel";
+            btncancel.Click += btncancel_Click;
             // 
             // btnaddselected
             // 
@@ -217,6 +218,7 @@
             btnaddselected.Size = new Size(189, 42);
             btnaddselected.TabIndex = 38;
             btnaddselected.Text = "Add Selected Items";
+            btnaddselected.Click += btnaddselected_Click_1;
             // 
             // CheckBox1
             // 

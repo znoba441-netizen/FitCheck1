@@ -10,10 +10,12 @@ using System.IO;
 
 namespace FitCheck1
 {
+    // Edit Item page: shows the details of one clothing item,
+    // lets the user change them, and saves through the ClothingItem class.
     public partial class EditItem : Form
     {
-        private int itemID;
-        private string imagePath = "";
+        private int itemID;                 // the item being edited
+        private string imagePath = "";      // current image path of the item
 
         public EditItem(int itemID)
         {
@@ -23,138 +25,34 @@ namespace FitCheck1
             LoadItemData();
 
             btncancel.Click += btncancel_Click;
-           
         }
+
+        // Loads the item from the database and shows it in the form fields
         private void LoadItemData()
         {
-            DatabaseConnection db = new DatabaseConnection();
-
-            using (SqlConnection con = db.GetConnection())
+            try
             {
-                string query = @"SELECT ItemName, Category, Color, Season,
-                                style, Pattern, Size, FabricType,
-                                MyNotes, ImagePath
-                         FROM ClothingItems
-                         WHERE ItemID = @ItemID";
+                // The class runs the SELECT and fills its fields
+                ClothingItem item = new ClothingItem();
+                item.ItemID = itemID;
+                item.ViewItemDetails();
 
-                using (SqlCommand cmd = new SqlCommand(query, con))
+                textitem.Text = item.ItemName;
+                Combcategory.Text = item.Category;
+                textcolor.Text = item.Color;
+                Combseason.Text = item.Season;
+                Combstyle.Text = item.style;
+                Combpattern.Text = item.Pattern;
+                textsize.Text = item.Size;
+                Combfabrict.Text = item.FabricType;
+                textmynote.Text = item.MyNotes;
+
+                imagePath = item.ImagePath ?? "";
+
+                // Show the image only if the file still exists
+                if (!string.IsNullOrWhiteSpace(imagePath) && File.Exists(imagePath))
                 {
-                    cmd.Parameters.AddWithValue("@ItemID", itemID);
-
-                    con.Open();
-
-                    using (SqlDataReader reader = cmd.ExecuteReader())
-                    {
-                        if (reader.Read())
-                        {
-                            textitem.Text = reader["ItemName"].ToString();
-                            Combcategory.Text = reader["Category"].ToString();
-                            textcolor.Text = reader["Color"].ToString();
-                            Combseason.Text = reader["Season"].ToString();
-                            Combstyle.Text = reader["style"].ToString();
-                            Combpattern.Text = reader["Pattern"].ToString();
-                            textsize.Text = reader["Size"].ToString();
-                            Combfabrict.Text = reader["FabricType"].ToString();
-                            textmynote.Text = reader["MyNotes"].ToString();
-
-
-                            imagePath = reader["ImagePath"] == DBNull.Value
-                           ? ""
-                         : reader["ImagePath"].ToString();
-
-                            if (!string.IsNullOrWhiteSpace(imagePath) && File.Exists(imagePath))
-                            {
-                                using (Image img = Image.FromFile(imagePath))
-                                {
-                                    picbox2image.Image = new Bitmap(img);
-                                }
-
-                                picbox2image.SizeMode = PictureBoxSizeMode.Zoom;
-                            }
-                            else
-                            {
-                                picbox2image.Image = null;
-                            }
-                        }
-                    }
-                }
-            }
-        }
-
-        private void guna2Button3_Click(object sender, EventArgs e)
-        {
-
-
-        }
-
-        private void btnsave_Click(object sender, EventArgs e)
-        {
-
-            DatabaseConnection db = new DatabaseConnection();
-
-            using (SqlConnection con = db.GetConnection())
-            {
-                string query = @"UPDATE ClothingItems
-                         SET ItemName = @ItemName,
-                             Category = @Category,
-                             Color = @Color,
-                             Season = @Season,
-                             style = @Style,
-                             Pattern = @Pattern,
-                             Size = @Size,
-                             FabricType = @FabricType,
-                             MyNotes = @MyNotes,
-                             ImagePath = @ImagePath
-                         WHERE ItemID = @ItemID";
-
-                using (SqlCommand cmd = new SqlCommand(query, con))
-                {
-                    cmd.Parameters.AddWithValue("@ItemName", textitem.Text);
-                    cmd.Parameters.AddWithValue("@Category", Combcategory.Text);
-                    cmd.Parameters.AddWithValue("@Color", textcolor.Text);
-                    cmd.Parameters.AddWithValue("@Season", Combseason.Text);
-                    cmd.Parameters.AddWithValue("@Style", Combstyle.Text);
-                    cmd.Parameters.AddWithValue("@Pattern", Combpattern.Text);
-                    cmd.Parameters.AddWithValue("@Size", textsize.Text);
-                    cmd.Parameters.AddWithValue("@FabricType", Combfabrict.Text);
-                    cmd.Parameters.AddWithValue("@MyNotes", textmynote.Text);
-                    cmd.Parameters.AddWithValue("@ImagePath",
-                        string.IsNullOrWhiteSpace(imagePath) ? (object)DBNull.Value : imagePath);
-                    cmd.Parameters.AddWithValue("@ItemID", itemID);
-
-                    con.Open();
-                    cmd.ExecuteNonQuery();
-                }
-            }
-
-            massage success = new massage(
-                "Changes Saved Successfully!!",
-                "Your clothing item has been updated successfully."
-            );
-
-            success.ShowDialog();
-
-            this.DialogResult = DialogResult.OK;
-            this.Close();
-        }
-
-        private void btncancel_Click(object sender, EventArgs e)
-        {
-            this.Close();
-
-        }
-
-        private void btnuimage_Click(object sender, EventArgs e)
-        {
-      
-            using (OpenFileDialog openFile = new OpenFileDialog())
-            {
-                openFile.Filter = "Image Files|*.jpg;*.jpeg;*.png;*.bmp";
-
-                if (openFile.ShowDialog() == DialogResult.OK)
-                {
-                    imagePath = openFile.FileName;
-
+                    // Copy into a Bitmap so the file is not locked by the form
                     using (Image img = Image.FromFile(imagePath))
                     {
                         picbox2image.Image = new Bitmap(img);
@@ -162,9 +60,102 @@ namespace FitCheck1
 
                     picbox2image.SizeMode = PictureBoxSizeMode.Zoom;
                 }
+                else
+                {
+                    picbox2image.Image = null;
+                }
+            }
+            catch (Exception ex)
+            {
+                // The form still opens, but tell the user the data could not be loaded
+                MessageBox.Show("Unable to load the clothing item.\n" + ex.Message);
+            }
+        }
+
+        // Not used: connected to a control by the designer
+        private void guna2Button3_Click(object sender, EventArgs e)
+        {
+        }
+
+        // Save button: sends the changes to the ClothingItem class
+        private void btnsave_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                // Create a ClothingItem object and fill it with the form values
+                ClothingItem item = new ClothingItem();
+                item.ItemID = itemID;
+                item.ItemName = textitem.Text;
+                item.Category = Combcategory.Text;
+                item.Color = textcolor.Text;
+                item.Season = Combseason.Text;
+                item.style = Combstyle.Text;
+                item.Pattern = Combpattern.Text;
+                item.Size = textsize.Text;
+                item.FabricType = Combfabrict.Text;
+                item.MyNotes = textmynote.Text;
+                item.ImagePath = imagePath;
+
+                // The class runs the UPDATE statement
+                item.EditItem();
+
+                MessageForm success = new MessageForm(
+                    "Changes Saved Successfully!!",
+                    "Your clothing item has been updated successfully."
+                );
+
+                success.ShowDialog();
+
+                // Tell the page that opened this one that the save worked
+                this.DialogResult = DialogResult.OK;
+                this.Close();
+            }
+            catch (Exception ex)
+            {
+                // Nothing was saved: keep the page open so the user can try again
+                MessageBox.Show("Unable to save the changes.\n" + ex.Message);
+            }
+        }
+
+        // Cancel button: closes the page without saving
+        private void btncancel_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        // Upload button: lets the user choose a new image and shows a preview
+        private void btnuimage_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using (OpenFileDialog openFile = new OpenFileDialog())
+                {
+                    openFile.Filter = "Image Files|*.jpg;*.jpeg;*.png;*.bmp";
+
+                    if (openFile.ShowDialog() == DialogResult.OK)
+                    {
+                        // Load the preview first: if the file is not a valid image this
+                        // throws, and imagePath keeps its old value
+                        using (Image img = Image.FromFile(openFile.FileName))
+                        {
+                            picbox2image.Image = new Bitmap(img);
+                        }
+
+                        imagePath = openFile.FileName;
+
+                        picbox2image.SizeMode = PictureBoxSizeMode.Zoom;
+                    }
+                }
+            }
+            catch (OutOfMemoryException)
+            {
+                // Image.FromFile throws this when the file is not a valid image
+                MessageBox.Show("The selected file is not a valid image.");
+            }
+            catch (IOException)
+            {
+                MessageBox.Show("The image file could not be read.");
             }
         }
     }
-    }
-
-
+}

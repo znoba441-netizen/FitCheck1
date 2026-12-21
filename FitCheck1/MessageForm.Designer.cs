@@ -1,6 +1,6 @@
 ﻿namespace FitCheck1
 {
-    partial class massage
+    partial class MessageForm
     {
         /// <summary>
         /// Required designer variable.
@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(massage));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MessageForm));
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
@@ -96,7 +96,7 @@
             lblTitle.Text = "Title";
             lblTitle.Click += lblTitle_Click;
             // 
-            // massage
+            // MessageForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -106,7 +106,7 @@
             Controls.Add(picIcon);
             Controls.Add(lblMessage);
             Controls.Add(lblTitle);
-            Name = "massage";
+            Name = "MessageForm";
             Text = "FitCheck";
             Click += massage_Click;
             ((System.ComponentModel.ISupportInitialize)picIcon).EndInit();

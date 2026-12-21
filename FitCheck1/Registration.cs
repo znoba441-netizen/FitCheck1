@@ -5,13 +5,11 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
-using System.Security.Cryptography;
-using Microsoft.Data.SqlClient;
-using System.Linq;
-
 
 namespace FitCheck1
 {
+    // Registration page: collects the details of a new user, validates them,
+    // and creates the account through the User class.
     public partial class Registration : Form
     {
         public Registration()
@@ -19,11 +17,10 @@ namespace FitCheck1
             InitializeComponent();
         }
 
+        // Create Account button: validates the input, then saves the new user
         private void btnCreateAccount_Click(object sender, EventArgs e)
         {
-
-
-            // Get values from textboxes
+            // Get values from the text boxes
             string name = txtFullName.Text.Trim();
             string email = txtEmail.Text.Trim();
             string password = txtPassword.Text;
@@ -31,13 +28,13 @@ namespace FitCheck1
             string ageText = txtAge.Text.Trim();
             string gender = cmbGender.Text;
 
-            // Check empty fields
+            // Check required fields (age and gender are optional)
             if (string.IsNullOrWhiteSpace(name) ||
                 string.IsNullOrWhiteSpace(email) ||
                 string.IsNullOrWhiteSpace(password) ||
                 string.IsNullOrWhiteSpace(confirmPassword))
             {
-                massage msg = new massage(
+                MessageForm msg = new MessageForm(
                     "Missing Information",
                     "Please fill in all required fields."
                 );
@@ -46,16 +43,9 @@ namespace FitCheck1
             }
 
             // Check email format
-            try
+            if (!User.IsValidEmail(email))
             {
-                var emailAddress = new System.Net.Mail.MailAddress(email);
-
-                if (emailAddress.Address != email)
-                    throw new FormatException();
-            }
-            catch (FormatException)
-            {
-                massage msg = new massage(
+                MessageForm msg = new MessageForm(
                     "Invalid Email!!",
                     "Please enter a valid email address."
                 );
@@ -63,24 +53,22 @@ namespace FitCheck1
                 msg.ShowDialog();
                 return;
             }
-            // Check password requirements
-            if (password.Length < 8 ||
-                !password.Any(char.IsUpper) ||
-                !password.Any(char.IsDigit) ||
-                !password.Any(ch => !char.IsLetterOrDigit(ch)))
-            {
-                massage msg = new massage(
-                 "Invalid Password!!",
-                 "Password must contain at least 8 characters, one uppercase letter(A-Z), one number(0-9), and one special character(@, #, !)."
 
-    );
+            // Check password requirements
+            if (!User.IsPasswordStrong(password))
+            {
+                MessageForm msg = new MessageForm(
+                    "Invalid Password!!",
+                    "Password must contain at least 8 characters, one uppercase letter(A-Z), one number(0-9), and one special character(@, #, !)."
+                );
                 msg.ShowDialog();
                 return;
             }
+
             // Check password confirmation
             if (password != confirmPassword)
             {
-                massage msg = new massage(
+                MessageForm msg = new MessageForm(
                     "Password Mismatch",
                     "Password and Confirm Password do not match."
                 );
@@ -88,120 +76,72 @@ namespace FitCheck1
                 return;
             }
 
-            // Validate age
+            // Validate age (optional: only checked when the user typed something)
             int age = 0;
 
             if (!string.IsNullOrWhiteSpace(ageText) &&
-                !int.TryParse(ageText, out age))
+                (!int.TryParse(ageText, out age) || !User.IsValidAge(age)))
             {
-
+                MessageBox.Show("Please enter a valid age.");
                 return;
             }
 
-            // Hash password
-            string hashedPassword = HashPassword(password);
-
-            // Save user to database
+            // Save the user to the database
             try
             {
-                DatabaseConnection db = new DatabaseConnection();
+                // Create a User object and fill it with the form values
+                User newUser = new User();
+                newUser.Name = name;
+                newUser.Email = email;
+                newUser.Password = User.HashPassword(password);     // only the hash is stored
+                newUser.Age = age;
+                newUser.Gender = gender;
 
-                using (SqlConnection connection = db.GetConnection())
+                // CreateAccount returns false when the email is already registered
+                if (!newUser.CreateAccount())
                 {
-                    connection.Open();
-                    // Check if email already exists
-                    string checkQuery = "SELECT COUNT(*) FROM Users WHERE Email = @Email";
+                    MessageForm msg = new MessageForm(
+                        "Email Already Registered!!",
+                        "This email is already registered. Please use another email."
+                    );
 
-                    using (SqlCommand checkCommand = new SqlCommand(checkQuery, connection))
-                    {
-                        checkCommand.Parameters.AddWithValue("@Email", email);
-
-                        int count = (int)checkCommand.ExecuteScalar();
-
-                        if (count > 0)
-                        {
-                            massage msg = new massage(
-                                "Email Already Registered!!",
-                                "This email is already registered. Please use another email."
-                            );
-
-                            msg.ShowDialog();
-                            return;
-                        }
-                    }
-                    string query = @"INSERT INTO Users
-                ([Name], Age, Email, [Password], Gender)
-                VALUES
-                (@Name, @Age, @Email, @Password, @Gender)";
-
-                    using (SqlCommand command = new SqlCommand(query, connection))
-                    {
-                        command.Parameters.AddWithValue("@Name", name);
-                        command.Parameters.AddWithValue("@Email", email);
-                        command.Parameters.AddWithValue("@Password", hashedPassword);
-
-                        command.Parameters.Add("@Age", SqlDbType.Int).Value =
-                            string.IsNullOrWhiteSpace(ageText)
-                            ? DBNull.Value : age;
-
-                        command.Parameters.Add("@Gender", SqlDbType.NVarChar, 20).Value =
-                            string.IsNullOrWhiteSpace(gender)
-                            ? DBNull.Value : gender;
-
-                        command.ExecuteNonQuery();
-                    }
+                    msg.ShowDialog();
+                    return;
                 }
 
-                massage success = new massage(
+                MessageForm success = new MessageForm(
                     "Registration Successfully!!",
                     "Your account has been created successfully.You can now log in"
                 );
 
-
-
                 success.ShowDialog();
 
-                // Open Login Form
+                // Open the Login page
                 Login loginForm = new Login();
                 loginForm.Show();
 
-                // Hide Registration Form
+                // Hide the Registration page
                 this.Hide();
             }
-            catch (SqlException)
+            catch (Exception ex)
             {
-
-
-
+                // The account was not created: tell the user instead of failing silently
+                MessageBox.Show("Unable to create the account.\n" + ex.Message);
             }
         }
 
-
-        private string HashPassword(string password)
-        {
-            byte[] salt = RandomNumberGenerator.GetBytes(16);
-
-            byte[] hash = Rfc2898DeriveBytes.Pbkdf2(
-                password,
-                salt,
-                600000,
-                HashAlgorithmName.SHA256,
-                32
-            );
-
-            return $"600000.{Convert.ToBase64String(salt)}.{Convert.ToBase64String(hash)}";
-        }
-
+        // "Already have an account" button: goes to the Login page
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            // Open Login Form
+            // Open the Login page
             Login loginForm = new Login();
             loginForm.Show();
 
-            // Hide Registration Form
+            // Hide the Registration page
             this.Hide();
         }
 
+        // Eye button: shows or hides the password
         private void btnShowPassword2_Click(object sender, EventArgs e)
         {
             if (txtPassword.UseSystemPasswordChar)
@@ -214,15 +154,16 @@ namespace FitCheck1
             }
         }
 
+        // Eye button: shows or hides the confirmation password
         private void btnShowPassword3_Click(object sender, EventArgs e)
         {
-            if (txtPassword.UseSystemPasswordChar)
+            if (txtConfirmPassword.UseSystemPasswordChar)
             {
-                txtPassword.UseSystemPasswordChar = false;
+                txtConfirmPassword.UseSystemPasswordChar = false;
             }
             else
             {
-                txtPassword.UseSystemPasswordChar = true;
+                txtConfirmPassword.UseSystemPasswordChar = true;
             }
         }
     }

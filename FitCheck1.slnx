@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="FitCheck1.Tests/FitCheck1.Tests.csproj" Id="49205548-bdf8-4fd2-bd36-9e37c2889c01" />
   <Project Path="FitCheck1/FitCheck1.csproj" />
 </Solution>

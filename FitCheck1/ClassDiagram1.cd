@@ -1,50 +1,70 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Comment CommentText="1">
-    <Position X="5.311" Y="2.314" Height="0.291" Width="0.7" />
+    <Position X="4.931" Y="2.745" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="0..*">
-    <Position X="6.886" Y="2.313" Height="0.291" Width="0.7" />
+    <Position X="6.556" Y="2.668" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="1">
-    <Position X="3.187" Y="5.024" Height="0.291" Width="0.7" />
+    <Position X="2.655" Y="6.596" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="0..*">
-    <Position X="3.166" Y="6.14" Height="0.291" Width="0.7" />
+    <Position X="2.659" Y="7.369" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="1">
-    <Position X="5.184" Y="6.43" Height="0.291" Width="0.7" />
+    <Position X="4.905" Y="12.493" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="0..*">
-    <Position X="8.961" Y="6.457" Height="0.291" Width="0.7" />
+    <Position X="11.242" Y="8.257" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="1">
-    <Position X="9.304" Y="4.337" Height="0.291" Width="0.7" />
+    <Position X="9.465" Y="2.052" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="0..*">
-    <Position X="10.342" Y="4.544" Height="0.291" Width="0.7" />
+    <Position X="11.003" Y="4.18" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="1">
-    <Position X="5.195" Y="8.297" Height="0.291" Width="0.7" />
+    <Position X="4.84" Y="9.412" Height="0.291" Width="0.7" />
   </Comment>
   <Comment CommentText="0..*">
-    <Position X="6.965" Y="8.015" Height="0.291" Width="0.7" />
+    <Position X="6.944" Y="9.323" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="1">
+    <Position X="4.963" Y="4.487" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="0..*">
+    <Position X="5.683" Y="5.365" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="0..*">
+    <Position X="4.673" Y="11.803" Height="0.291" Width="0.7" />
+  </Comment>
+  <Comment CommentText="0..*">
+    <Position X="8.112" Y="6.104" Height="0.291" Width="0.7" />
   </Comment>
   <Class Name="FitCheck1.User">
-    <Position X="3" Y="1.25" Width="2.25" />
+    <Position X="2.5" Y="0.75" Width="2.25" />
+    <NestedTypes>
+      <Enum Name="FitCheck1.User.ChangePasswordResult" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>User.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
     <TypeIdentifier>
-      <HashCode>AAAAAAAAACAAggCAAEAABAwEAAAAAAASAAAQAAADAAA=</HashCode>
+      <HashCode>AAAAAAAgACAEggCAAUACBQwEQAAAAAASAABQAAAjAAQ=</HashCode>
       <FileName>User.cs</FileName>
     </TypeIdentifier>
     <ShowAsAssociation>
       <Property Name="ClothingItem" />
       <Property Name="Outfit" />
+      <Property Name="NotificationManager" />
     </ShowAsAssociation>
   </Class>
   <Class Name="FitCheck1.ClothingItem">
     <Position X="7.75" Y="0.5" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAEAAAEARAEgAAAgQCAAIgQgAAEAAgAAAAAkAAACCA=</HashCode>
+      <HashCode>AAAEAAAEARAEgAAAoQCAAIgQkAAEAAgAAAAAkAAACCA=</HashCode>
       <FileName>ClothingItem.cs</FileName>
     </TypeIdentifier>
     <ShowAsAssociation>
@@ -52,28 +72,55 @@
     </ShowAsAssociation>
   </Class>
   <Class Name="FitCheck1.Outfit">
-    <Position X="3" Y="6.75" Width="2" />
+    <Position X="2.5" Y="8" Width="2" />
     <TypeIdentifier>
-      <HashCode>ABAAAgAAARAEAQAAAADQAAgAACAIAAAABggAAAAAAAg=</HashCode>
+      <HashCode>ABBAAgAAARAEAQAAAADQAAgAACAIAAAADggAAAACAAg=</HashCode>
       <FileName>Outfit.cs</FileName>
     </TypeIdentifier>
     <ShowAsAssociation>
       <Property Name="OutfitItem" />
-      <Property Name="FitcheckAnalysis" />
+      <Property Name="FitcheckAnalysis1" />
+      <Property Name="ClothingItem" />
     </ShowAsAssociation>
   </Class>
   <Class Name="FitCheck1.OutfitItem">
-    <Position X="10.75" Y="5" Width="1.5" />
+    <Position X="11.25" Y="5.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAgABAAAAAgAAAAAAFAAAAAAAAAAA=</HashCode>
       <FileName>OutfitItem.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="FitCheck1.FitcheckAnalysis">
-    <Position X="7.75" Y="7" Width="2" />
+  <Class Name="FitCheck1.FitcheckAnalysis1">
+    <Position X="8.5" Y="7.25" Width="2" />
+    <NestedTypes>
+      <Class Name="FitCheck1.FitcheckAnalysis1.AnalysisItem" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>FitcheckAnalysis1.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="FitCheck1.FitcheckAnalysis1.AnalysisReport" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>FitcheckAnalysis1.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
     <TypeIdentifier>
-      <HashCode>AAQACEAAAAAAAgEAEABAAAAEEAAAAAAAAABAAAAAAAA=</HashCode>
-      <FileName>FitCheckAnalysis.cs</FileName>
+      <HashCode>AAQACEAAAAAAAgEAEABAAAQEEIAAAAAAAABAAAQAAAA=</HashCode>
+      <FileName>FitcheckAnalysis1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FitCheck1.DatabaseConnection">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAABBAAAAA=</HashCode>
+      <FileName>DatabaseConnection.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FitCheck1.NotificationManager">
+    <Position X="5.5" Y="6.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAIAAAAAA=</HashCode>
+      <FileName>NotificationManager.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Font Name="Segoe UI" Size="9" />

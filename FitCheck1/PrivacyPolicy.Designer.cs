@@ -36,7 +36,7 @@
             guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             label2 = new Label();
             label1 = new Label();
-            guna2Button2 = new Guna.UI2.WinForms.Guna2Button();
+            btnClose = new Guna.UI2.WinForms.Guna2Button();
             guna2Panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -76,23 +76,24 @@
             label1.TabIndex = 0;
             label1.Text = "FitCheck Privacy Policy";
             // 
-            // guna2Button2
+            // btnClose
             // 
-            guna2Button2.BorderRadius = 6;
-            guna2Button2.CustomizableEdges = customizableEdges3;
-            guna2Button2.DisabledState.BorderColor = Color.DarkGray;
-            guna2Button2.DisabledState.CustomBorderColor = Color.DarkGray;
-            guna2Button2.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            guna2Button2.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            guna2Button2.FillColor = Color.FromArgb(88, 21, 41);
-            guna2Button2.Font = new Font("Segoe UI", 9F);
-            guna2Button2.ForeColor = Color.White;
-            guna2Button2.Location = new Point(472, 339);
-            guna2Button2.Name = "guna2Button2";
-            guna2Button2.ShadowDecoration.CustomizableEdges = customizableEdges4;
-            guna2Button2.Size = new Size(225, 56);
-            guna2Button2.TabIndex = 23;
-            guna2Button2.Text = "CLOSE";
+            btnClose.BorderRadius = 6;
+            btnClose.CustomizableEdges = customizableEdges3;
+            btnClose.DisabledState.BorderColor = Color.DarkGray;
+            btnClose.DisabledState.CustomBorderColor = Color.DarkGray;
+            btnClose.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            btnClose.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            btnClose.FillColor = Color.FromArgb(88, 21, 41);
+            btnClose.Font = new Font("Segoe UI", 9F);
+            btnClose.ForeColor = Color.White;
+            btnClose.Location = new Point(472, 339);
+            btnClose.Name = "btnClose";
+            btnClose.ShadowDecoration.CustomizableEdges = customizableEdges4;
+            btnClose.Size = new Size(225, 56);
+            btnClose.TabIndex = 23;
+            btnClose.Text = "CLOSE";
+            btnClose.Click += btnClose_Click;
             // 
             // Privacy_Policy
             // 
@@ -101,7 +102,7 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(800, 450);
-            Controls.Add(guna2Button2);
+            Controls.Add(btnClose);
             Controls.Add(guna2Panel1);
             Name = "Privacy_Policy";
             Text = "Privacy_Policy";
@@ -114,7 +115,7 @@
 
         private Guna.UI2.WinForms.Guna2Panel guna2Panel1;
         private Label label1;
-        private Guna.UI2.WinForms.Guna2Button guna2Button2;
+        private Guna.UI2.WinForms.Guna2Button btnClose;
         private Label label2;
     }
 }

@@ -7,9 +7,11 @@ using Microsoft.Data.SqlClient;
 
 namespace FitCheck1
 {
+    // View Item page: shows the details of one clothing item (read only).
+    // The data is loaded through the ClothingItem class.
     public partial class ViewItem : Form
     {
-        private int itemID;
+        private int itemID;     // the item being viewed
 
         public ViewItem(int itemID)
         {
@@ -20,62 +22,53 @@ namespace FitCheck1
             LoadItemDetails();
             btnback.Click += btnback_Click;
         }
+
+        // Loads the item from the database and shows it on the page
         private void LoadItemDetails()
         {
-            DatabaseConnection db = new DatabaseConnection();
-
-            using (SqlConnection con = db.GetConnection())
+            try
             {
-                string query = @"SELECT ItemName, Category, Color, Season,
-                                style, Pattern, Size, FabricType,
-                                MyNotes, ImagePath
-                         FROM ClothingItems
-                         WHERE ItemID = @ItemID";
+                // The class runs the SELECT and fills its fields
+                ClothingItem item = new ClothingItem();
+                item.ItemID = itemID;
+                item.ViewItemDetails();
 
-                using (SqlCommand cmd = new SqlCommand(query, con))
+                labelitemnameresult.Text = item.ItemName;
+                labelcategoryresult.Text = item.Category;
+                labelcolorresult.Text = item.Color;
+                labelautumnresult.Text = item.Season;
+                labelstyleresult.Text = item.style;
+                labelpatternresult.Text = item.Pattern;
+                labelsizeresult.Text = item.Size;
+                labelfabrictyperesult.Text = item.FabricType;
+                labelmynoteresult.Text = item.MyNotes;
+
+                string imagePath = item.ImagePath;
+
+                // Show the image only if the file still exists
+                if (!string.IsNullOrWhiteSpace(imagePath) && File.Exists(imagePath))
                 {
-                    cmd.Parameters.AddWithValue("@ItemID", itemID);
-
-                    con.Open();
-
-                    using (SqlDataReader reader = cmd.ExecuteReader())
+                    // Copy into a Bitmap so the file is not locked by the form
+                    using (Image img = Image.FromFile(imagePath))
                     {
-                        if (reader.Read())
-                        {
-                            labelitemnameresult.Text = reader["ItemName"].ToString();
-                            labelcategoryresult.Text = reader["Category"].ToString();
-                            labelcolorresult.Text = reader["Color"].ToString();
-                            labelautumnresult.Text = reader["Season"].ToString();
-                            labelstyleresult.Text = reader["style"].ToString();
-                            labelpatternresult.Text = reader["Pattern"].ToString();
-                            labelsizeresult.Text = reader["Size"].ToString();
-                            labelfabrictyperesult.Text = reader["FabricType"].ToString();
-                            labelmynoteresult.Text = reader["MyNotes"].ToString();
-
-                            string imagePath = reader["ImagePath"] == DBNull.Value
-                                ? ""
-                                : reader["ImagePath"].ToString();
-
-                            if (!string.IsNullOrWhiteSpace(imagePath) &&
-                                File.Exists(imagePath))
-                            {
-                                using (Image img = Image.FromFile(imagePath))
-                                {
-                                    Picturebox.Image = new Bitmap(img);
-                                }
-
-                                Picturebox.SizeMode = PictureBoxSizeMode.Zoom;
-                            }
-                            else
-                            {
-                                Picturebox.Image = null;
-                            }
-
-                        }
+                        Picturebox.Image = new Bitmap(img);
                     }
+
+                    Picturebox.SizeMode = PictureBoxSizeMode.Zoom;
+                }
+                else
+                {
+                    Picturebox.Image = null;
                 }
             }
+            catch (Exception ex)
+            {
+                // The page still opens, but tell the user the data could not be loaded
+                MessageBox.Show("Unable to load the clothing item.\n" + ex.Message);
+            }
         }
+
+        // Edit button: opens the Edit Item page and refreshes this page if the user saved
         private void btnedit_Click(object sender, EventArgs e)
         {
             EditItem editForm = new EditItem(itemID);
@@ -85,21 +78,20 @@ namespace FitCheck1
                 LoadItemDetails();
             }
         }
-       
+
+        // Not used: connected to labels by the designer
         private void label3_Click(object sender, EventArgs e)
         {
-
         }
 
         private void label6_Click(object sender, EventArgs e)
         {
-
         }
 
+        // Back button: closes this page
         private void btnback_Click(object sender, EventArgs e)
         {
             this.Close();
-
         }
     }
 }

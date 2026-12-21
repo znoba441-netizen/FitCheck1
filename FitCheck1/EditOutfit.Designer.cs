@@ -28,62 +28,68 @@
         /// </summary>
         private void InitializeComponent()
         {
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges5 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges187 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges188 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges184 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges185 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges186 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges189 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(EditOutfit));
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges6 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges7 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges8 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges9 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges38 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges39 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges10 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges11 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges12 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges13 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges14 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges15 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges16 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges17 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges21 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges22 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges18 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges19 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges20 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges26 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges27 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges23 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges24 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges25 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges31 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges32 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges28 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges29 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges30 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges36 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges37 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges33 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges34 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges35 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges50 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges51 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges40 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges41 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges42 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges43 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges44 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges45 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges46 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges47 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges48 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges49 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges52 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges53 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges54 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges55 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges190 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges191 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges192 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges223 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges224 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges193 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges194 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges195 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges196 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges197 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges198 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges199 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges200 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges201 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges202 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges206 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges207 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges203 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges204 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges205 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges211 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges212 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges208 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges209 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges210 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges216 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges217 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges213 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges214 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges215 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges221 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges222 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges218 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges219 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges220 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges235 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges236 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges225 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges226 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges227 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges228 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges229 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges230 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges231 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges232 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges233 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges234 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges237 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges238 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges239 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges240 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges243 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges244 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges241 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges242 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Panelitem1 = new Guna.UI2.WinForms.Guna2Panel();
             btndelete1 = new Guna.UI2.WinForms.Guna2CircleButton();
             panelpic1 = new Guna.UI2.WinForms.Guna2PictureBox();
@@ -91,6 +97,8 @@
             btnsave = new Guna.UI2.WinForms.Guna2Button();
             label8 = new Label();
             Paneldetails = new Guna.UI2.WinForms.Guna2Panel();
+            Combseason = new Guna.UI2.WinForms.Guna2ComboBox();
+            labelseason = new Label();
             labelstyle = new Label();
             Combstyle = new Guna.UI2.WinForms.Guna2ComboBox();
             labeloccasion = new Label();
@@ -121,21 +129,24 @@
             picbox2 = new Guna.UI2.WinForms.Guna2PictureBox();
             label5 = new Label();
             panel1 = new Panel();
-            button6 = new Button();
-            button10 = new Button();
+            btnsettings = new Button();
+            btnlogout = new Button();
+            btnprofile = new Button();
             label11 = new Label();
-            button7 = new Button();
             pictureBox1 = new PictureBox();
             guna2PictureBox5 = new Guna.UI2.WinForms.Guna2PictureBox();
             panel5 = new Panel();
-            guna2ImageButton1 = new Guna.UI2.WinForms.Guna2ImageButton();
-            button9 = new Button();
-            guna2CircleButton6 = new Guna.UI2.WinForms.Guna2CircleButton();
-            button5 = new Button();
-            button4 = new Button();
-            button1 = new Button();
-            button3 = new Button();
-            button2 = new Button();
+            btnBell = new Guna.UI2.WinForms.Guna2ImageButton();
+            btnfavorite_outfit = new Button();
+            btnLan = new Guna.UI2.WinForms.Guna2CircleButton();
+            btnsaved_outfit = new Button();
+            btnfitcheck_analysis = new Button();
+            btndashboard = new Button();
+            btnoutfit_builder = new Button();
+            btnwardrobe = new Button();
+            PanelNotifications = new Guna.UI2.WinForms.Guna2Panel();
+            guna2Button4 = new Guna.UI2.WinForms.Guna2Button();
+            flowNotifications = new FlowLayoutPanel();
             Panelitem1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)panelpic1).BeginInit();
             Paneldetails.SuspendLayout();
@@ -157,6 +168,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)guna2PictureBox5).BeginInit();
             panel5.SuspendLayout();
+            PanelNotifications.SuspendLayout();
             SuspendLayout();
             // 
             // Panelitem1
@@ -169,11 +181,11 @@
             Panelitem1.Controls.Add(panelpic1);
             Panelitem1.CustomBorderColor = Color.MistyRose;
             Panelitem1.CustomBorderThickness = new Padding(5);
-            Panelitem1.CustomizableEdges = customizableEdges4;
+            Panelitem1.CustomizableEdges = customizableEdges187;
             Panelitem1.FillColor = Color.Transparent;
-            Panelitem1.Location = new Point(34, 287);
+            Panelitem1.Location = new Point(34, 361);
             Panelitem1.Name = "Panelitem1";
-            Panelitem1.ShadowDecoration.CustomizableEdges = customizableEdges5;
+            Panelitem1.ShadowDecoration.CustomizableEdges = customizableEdges188;
             Panelitem1.Size = new Size(157, 162);
             Panelitem1.TabIndex = 27;
             // 
@@ -188,7 +200,7 @@
             btndelete1.ForeColor = Color.White;
             btndelete1.Location = new Point(117, -1);
             btndelete1.Name = "btndelete1";
-            btndelete1.ShadowDecoration.CustomizableEdges = customizableEdges1;
+            btndelete1.ShadowDecoration.CustomizableEdges = customizableEdges184;
             btndelete1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             btndelete1.Size = new Size(37, 34);
             btndelete1.TabIndex = 38;
@@ -199,13 +211,12 @@
             // 
             panelpic1.BackColor = Color.Transparent;
             panelpic1.BorderRadius = 15;
-            panelpic1.CustomizableEdges = customizableEdges2;
+            panelpic1.CustomizableEdges = customizableEdges185;
             panelpic1.FillColor = Color.Transparent;
-            panelpic1.Image = (Image)resources.GetObject("panelpic1.Image");
             panelpic1.ImageRotate = 0F;
             panelpic1.Location = new Point(8, 3);
             panelpic1.Name = "panelpic1";
-            panelpic1.ShadowDecoration.CustomizableEdges = customizableEdges3;
+            panelpic1.ShadowDecoration.CustomizableEdges = customizableEdges186;
             panelpic1.Size = new Size(138, 156);
             panelpic1.SizeMode = PictureBoxSizeMode.Zoom;
             panelpic1.TabIndex = 0;
@@ -214,7 +225,7 @@
             // btncancel
             // 
             btncancel.BorderRadius = 10;
-            btncancel.CustomizableEdges = customizableEdges6;
+            btncancel.CustomizableEdges = customizableEdges189;
             btncancel.DisabledState.BorderColor = Color.DarkGray;
             btncancel.DisabledState.CustomBorderColor = Color.DarkGray;
             btncancel.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -225,15 +236,16 @@
             btncancel.Image = (Image)resources.GetObject("btncancel.Image");
             btncancel.Location = new Point(1087, 892);
             btncancel.Name = "btncancel";
-            btncancel.ShadowDecoration.CustomizableEdges = customizableEdges7;
+            btncancel.ShadowDecoration.CustomizableEdges = customizableEdges190;
             btncancel.Size = new Size(137, 42);
             btncancel.TabIndex = 36;
             btncancel.Text = "Cancel";
+            btncancel.Click += btncancel_Click;
             // 
             // btnsave
             // 
             btnsave.BorderRadius = 10;
-            btnsave.CustomizableEdges = customizableEdges8;
+            btnsave.CustomizableEdges = customizableEdges191;
             btnsave.DisabledState.BorderColor = Color.DarkGray;
             btnsave.DisabledState.CustomBorderColor = Color.DarkGray;
             btnsave.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -244,7 +256,7 @@
             btnsave.Image = (Image)resources.GetObject("btnsave.Image");
             btnsave.Location = new Point(873, 892);
             btnsave.Name = "btnsave";
-            btnsave.ShadowDecoration.CustomizableEdges = customizableEdges9;
+            btnsave.ShadowDecoration.CustomizableEdges = customizableEdges192;
             btnsave.Size = new Size(189, 42);
             btnsave.TabIndex = 35;
             btnsave.Text = "Save Changes";
@@ -255,7 +267,7 @@
             label8.AutoSize = true;
             label8.Font = new Font("Andalus", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label8.ForeColor = Color.FromArgb(88, 21, 41);
-            label8.Location = new Point(26, 238);
+            label8.Location = new Point(26, 312);
             label8.Name = "label8";
             label8.Size = new Size(190, 43);
             label8.TabIndex = 34;
@@ -265,6 +277,8 @@
             // 
             Paneldetails.BackColor = Color.Transparent;
             Paneldetails.BorderRadius = 16;
+            Paneldetails.Controls.Add(Combseason);
+            Paneldetails.Controls.Add(labelseason);
             Paneldetails.Controls.Add(labelstyle);
             Paneldetails.Controls.Add(Combstyle);
             Paneldetails.Controls.Add(labeloccasion);
@@ -278,14 +292,45 @@
             Paneldetails.Controls.Add(Panelitem3);
             Paneldetails.Controls.Add(Panelitem2);
             Paneldetails.Controls.Add(Panelitem5);
-            Paneldetails.CustomizableEdges = customizableEdges38;
+            Paneldetails.CustomizableEdges = customizableEdges223;
             Paneldetails.FillColor = Color.FromArgb(255, 249, 243);
-            Paneldetails.Location = new Point(267, 230);
+            Paneldetails.Location = new Point(267, 205);
             Paneldetails.Name = "Paneldetails";
             Paneldetails.ShadowDecoration.Color = Color.Linen;
-            Paneldetails.ShadowDecoration.CustomizableEdges = customizableEdges39;
-            Paneldetails.Size = new Size(560, 704);
+            Paneldetails.ShadowDecoration.CustomizableEdges = customizableEdges224;
+            Paneldetails.Size = new Size(560, 746);
             Paneldetails.TabIndex = 14;
+            // 
+            // Combseason
+            // 
+            Combseason.BackColor = Color.Transparent;
+            Combseason.BorderRadius = 6;
+            Combseason.CustomizableEdges = customizableEdges193;
+            Combseason.DrawMode = DrawMode.OwnerDrawFixed;
+            Combseason.DropDownStyle = ComboBoxStyle.DropDownList;
+            Combseason.FillColor = Color.WhiteSmoke;
+            Combseason.FocusedColor = Color.FromArgb(94, 148, 255);
+            Combseason.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
+            Combseason.Font = new Font("Segoe UI", 10F);
+            Combseason.ForeColor = Color.FromArgb(68, 88, 112);
+            Combseason.ItemHeight = 30;
+            Combseason.Items.AddRange(new object[] { "Summer", "Winter", "Spring", "Autumn", "All Seasons" });
+            Combseason.Location = new Point(31, 285);
+            Combseason.Name = "Combseason";
+            Combseason.ShadowDecoration.CustomizableEdges = customizableEdges194;
+            Combseason.Size = new Size(508, 36);
+            Combseason.TabIndex = 45;
+            // 
+            // labelseason
+            // 
+            labelseason.AutoSize = true;
+            labelseason.Font = new Font("Andalus", 13.8F, FontStyle.Bold);
+            labelseason.ForeColor = Color.FromArgb(88, 21, 41);
+            labelseason.Location = new Point(34, 246);
+            labelseason.Name = "labelseason";
+            labelseason.Size = new Size(84, 36);
+            labelseason.TabIndex = 44;
+            labelseason.Text = "Season";
             // 
             // labelstyle
             // 
@@ -302,7 +347,7 @@
             // 
             Combstyle.BackColor = Color.Transparent;
             Combstyle.BorderRadius = 6;
-            Combstyle.CustomizableEdges = customizableEdges10;
+            Combstyle.CustomizableEdges = customizableEdges195;
             Combstyle.DrawMode = DrawMode.OwnerDrawFixed;
             Combstyle.DropDownStyle = ComboBoxStyle.DropDownList;
             Combstyle.FillColor = Color.WhiteSmoke;
@@ -314,7 +359,7 @@
             Combstyle.Items.AddRange(new object[] { "Casual", "Formal", "Elegant", "Sporty", "Streetwear", "Classic", "Minimalist", "Vintage", "Chic", "Modest" });
             Combstyle.Location = new Point(31, 199);
             Combstyle.Name = "Combstyle";
-            Combstyle.ShadowDecoration.CustomizableEdges = customizableEdges11;
+            Combstyle.ShadowDecoration.CustomizableEdges = customizableEdges196;
             Combstyle.Size = new Size(508, 36);
             Combstyle.TabIndex = 43;
             Combstyle.SelectedIndexChanged += guna2ComboBox2_SelectedIndexChanged;
@@ -345,7 +390,7 @@
             // 
             Comboccasion.BackColor = Color.Transparent;
             Comboccasion.BorderRadius = 6;
-            Comboccasion.CustomizableEdges = customizableEdges12;
+            Comboccasion.CustomizableEdges = customizableEdges197;
             Comboccasion.DrawMode = DrawMode.OwnerDrawFixed;
             Comboccasion.DropDownStyle = ComboBoxStyle.DropDownList;
             Comboccasion.FillColor = Color.WhiteSmoke;
@@ -357,14 +402,14 @@
             Comboccasion.Items.AddRange(new object[] { "University", "Work", "Party", "Wedding", "Date", "Shopping", "Travel", "Family Gathering", "Casual Outing", "Special Event" });
             Comboccasion.Location = new Point(34, 121);
             Comboccasion.Name = "Comboccasion";
-            Comboccasion.ShadowDecoration.CustomizableEdges = customizableEdges13;
+            Comboccasion.ShadowDecoration.CustomizableEdges = customizableEdges198;
             Comboccasion.Size = new Size(505, 36);
             Comboccasion.TabIndex = 42;
             // 
             // textboxoutfitname
             // 
             textboxoutfitname.BorderRadius = 6;
-            textboxoutfitname.CustomizableEdges = customizableEdges14;
+            textboxoutfitname.CustomizableEdges = customizableEdges199;
             textboxoutfitname.DefaultText = "";
             textboxoutfitname.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             textboxoutfitname.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -379,14 +424,14 @@
             textboxoutfitname.Name = "textboxoutfitname";
             textboxoutfitname.PlaceholderText = "e.g. Winter Look";
             textboxoutfitname.SelectedText = "";
-            textboxoutfitname.ShadowDecoration.CustomizableEdges = customizableEdges15;
+            textboxoutfitname.ShadowDecoration.CustomizableEdges = customizableEdges200;
             textboxoutfitname.Size = new Size(508, 38);
             textboxoutfitname.TabIndex = 41;
             // 
             // btnadd
             // 
             btnadd.BorderRadius = 10;
-            btnadd.CustomizableEdges = customizableEdges16;
+            btnadd.CustomizableEdges = customizableEdges201;
             btnadd.DisabledState.BorderColor = Color.DarkGray;
             btnadd.DisabledState.CustomBorderColor = Color.DarkGray;
             btnadd.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -395,9 +440,9 @@
             btnadd.Font = new Font("Andalus", 10F);
             btnadd.ForeColor = Color.FromArgb(88, 21, 41);
             btnadd.Image = (Image)resources.GetObject("btnadd.Image");
-            btnadd.Location = new Point(26, 641);
+            btnadd.Location = new Point(26, 696);
             btnadd.Name = "btnadd";
-            btnadd.ShadowDecoration.CustomizableEdges = customizableEdges17;
+            btnadd.ShadowDecoration.CustomizableEdges = customizableEdges202;
             btnadd.Size = new Size(513, 42);
             btnadd.TabIndex = 37;
             btnadd.Text = "Add Item";
@@ -413,11 +458,11 @@
             Panelitem4.Controls.Add(panelpic4);
             Panelitem4.CustomBorderColor = Color.MistyRose;
             Panelitem4.CustomBorderThickness = new Padding(5);
-            Panelitem4.CustomizableEdges = customizableEdges21;
+            Panelitem4.CustomizableEdges = customizableEdges206;
             Panelitem4.FillColor = Color.Transparent;
-            Panelitem4.Location = new Point(31, 455);
+            Panelitem4.Location = new Point(31, 529);
             Panelitem4.Name = "Panelitem4";
-            Panelitem4.ShadowDecoration.CustomizableEdges = customizableEdges22;
+            Panelitem4.ShadowDecoration.CustomizableEdges = customizableEdges207;
             Panelitem4.Size = new Size(157, 162);
             Panelitem4.TabIndex = 28;
             // 
@@ -432,7 +477,7 @@
             btndelete4.ForeColor = Color.White;
             btndelete4.Location = new Point(118, 0);
             btndelete4.Name = "btndelete4";
-            btndelete4.ShadowDecoration.CustomizableEdges = customizableEdges18;
+            btndelete4.ShadowDecoration.CustomizableEdges = customizableEdges203;
             btndelete4.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             btndelete4.Size = new Size(37, 34);
             btndelete4.TabIndex = 42;
@@ -443,12 +488,12 @@
             // 
             panelpic4.BackColor = Color.Transparent;
             panelpic4.BorderRadius = 15;
-            panelpic4.CustomizableEdges = customizableEdges19;
-            panelpic4.Image = (Image)resources.GetObject("panelpic4.Image");
+            panelpic4.CustomizableEdges = customizableEdges204;
+            panelpic4.FillColor = Color.Transparent;
             panelpic4.ImageRotate = 0F;
             panelpic4.Location = new Point(3, 12);
             panelpic4.Name = "panelpic4";
-            panelpic4.ShadowDecoration.CustomizableEdges = customizableEdges20;
+            panelpic4.ShadowDecoration.CustomizableEdges = customizableEdges205;
             panelpic4.Size = new Size(151, 147);
             panelpic4.SizeMode = PictureBoxSizeMode.Zoom;
             panelpic4.TabIndex = 1;
@@ -464,11 +509,11 @@
             Panelitem3.Controls.Add(panelpic3);
             Panelitem3.CustomBorderColor = Color.MistyRose;
             Panelitem3.CustomBorderThickness = new Padding(5);
-            Panelitem3.CustomizableEdges = customizableEdges26;
+            Panelitem3.CustomizableEdges = customizableEdges211;
             Panelitem3.FillColor = Color.Transparent;
-            Panelitem3.Location = new Point(362, 287);
+            Panelitem3.Location = new Point(362, 361);
             Panelitem3.Name = "Panelitem3";
-            Panelitem3.ShadowDecoration.CustomizableEdges = customizableEdges27;
+            Panelitem3.ShadowDecoration.CustomizableEdges = customizableEdges212;
             Panelitem3.Size = new Size(157, 162);
             Panelitem3.TabIndex = 30;
             // 
@@ -483,7 +528,7 @@
             btndelete3.ForeColor = Color.White;
             btndelete3.Location = new Point(120, 0);
             btndelete3.Name = "btndelete3";
-            btndelete3.ShadowDecoration.CustomizableEdges = customizableEdges23;
+            btndelete3.ShadowDecoration.CustomizableEdges = customizableEdges208;
             btndelete3.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             btndelete3.Size = new Size(37, 34);
             btndelete3.TabIndex = 40;
@@ -494,12 +539,12 @@
             // 
             panelpic3.BackColor = Color.Transparent;
             panelpic3.BorderRadius = 15;
-            panelpic3.CustomizableEdges = customizableEdges24;
-            panelpic3.Image = (Image)resources.GetObject("panelpic3.Image");
+            panelpic3.CustomizableEdges = customizableEdges209;
+            panelpic3.FillColor = Color.Transparent;
             panelpic3.ImageRotate = 0F;
             panelpic3.Location = new Point(12, 10);
             panelpic3.Name = "panelpic3";
-            panelpic3.ShadowDecoration.CustomizableEdges = customizableEdges25;
+            panelpic3.ShadowDecoration.CustomizableEdges = customizableEdges210;
             panelpic3.Size = new Size(136, 136);
             panelpic3.SizeMode = PictureBoxSizeMode.Zoom;
             panelpic3.TabIndex = 2;
@@ -515,11 +560,11 @@
             Panelitem2.Controls.Add(panelpic2);
             Panelitem2.CustomBorderColor = Color.MistyRose;
             Panelitem2.CustomBorderThickness = new Padding(5);
-            Panelitem2.CustomizableEdges = customizableEdges31;
+            Panelitem2.CustomizableEdges = customizableEdges216;
             Panelitem2.FillColor = Color.Transparent;
-            Panelitem2.Location = new Point(199, 284);
+            Panelitem2.Location = new Point(199, 358);
             Panelitem2.Name = "Panelitem2";
-            Panelitem2.ShadowDecoration.CustomizableEdges = customizableEdges32;
+            Panelitem2.ShadowDecoration.CustomizableEdges = customizableEdges217;
             Panelitem2.Size = new Size(157, 162);
             Panelitem2.TabIndex = 29;
             // 
@@ -534,7 +579,7 @@
             btndelete2.ForeColor = Color.White;
             btndelete2.Location = new Point(117, 0);
             btndelete2.Name = "btndelete2";
-            btndelete2.ShadowDecoration.CustomizableEdges = customizableEdges28;
+            btndelete2.ShadowDecoration.CustomizableEdges = customizableEdges213;
             btndelete2.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             btndelete2.Size = new Size(37, 34);
             btndelete2.TabIndex = 39;
@@ -545,12 +590,12 @@
             // 
             panelpic2.BackColor = Color.Transparent;
             panelpic2.BorderRadius = 15;
-            panelpic2.CustomizableEdges = customizableEdges29;
-            panelpic2.Image = (Image)resources.GetObject("panelpic2.Image");
+            panelpic2.CustomizableEdges = customizableEdges214;
+            panelpic2.FillColor = Color.Transparent;
             panelpic2.ImageRotate = 0F;
             panelpic2.Location = new Point(6, 6);
             panelpic2.Name = "panelpic2";
-            panelpic2.ShadowDecoration.CustomizableEdges = customizableEdges30;
+            panelpic2.ShadowDecoration.CustomizableEdges = customizableEdges215;
             panelpic2.Size = new Size(148, 138);
             panelpic2.SizeMode = PictureBoxSizeMode.Zoom;
             panelpic2.TabIndex = 3;
@@ -566,11 +611,11 @@
             Panelitem5.Controls.Add(panelpic5);
             Panelitem5.CustomBorderColor = Color.MistyRose;
             Panelitem5.CustomBorderThickness = new Padding(5);
-            Panelitem5.CustomizableEdges = customizableEdges36;
+            Panelitem5.CustomizableEdges = customizableEdges221;
             Panelitem5.FillColor = Color.Transparent;
-            Panelitem5.Location = new Point(199, 455);
+            Panelitem5.Location = new Point(199, 529);
             Panelitem5.Name = "Panelitem5";
-            Panelitem5.ShadowDecoration.CustomizableEdges = customizableEdges37;
+            Panelitem5.ShadowDecoration.CustomizableEdges = customizableEdges222;
             Panelitem5.Size = new Size(157, 162);
             Panelitem5.TabIndex = 30;
             // 
@@ -585,7 +630,7 @@
             btndelete5.ForeColor = Color.White;
             btndelete5.Location = new Point(120, 0);
             btndelete5.Name = "btndelete5";
-            btndelete5.ShadowDecoration.CustomizableEdges = customizableEdges33;
+            btndelete5.ShadowDecoration.CustomizableEdges = customizableEdges218;
             btndelete5.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             btndelete5.Size = new Size(37, 34);
             btndelete5.TabIndex = 41;
@@ -596,12 +641,12 @@
             // 
             panelpic5.BackColor = Color.Transparent;
             panelpic5.BorderRadius = 15;
-            panelpic5.CustomizableEdges = customizableEdges34;
-            panelpic5.Image = (Image)resources.GetObject("panelpic5.Image");
+            panelpic5.CustomizableEdges = customizableEdges219;
+            panelpic5.FillColor = Color.Transparent;
             panelpic5.ImageRotate = 0F;
             panelpic5.Location = new Point(15, 10);
             panelpic5.Name = "panelpic5";
-            panelpic5.ShadowDecoration.CustomizableEdges = customizableEdges35;
+            panelpic5.ShadowDecoration.CustomizableEdges = customizableEdges220;
             panelpic5.Size = new Size(127, 139);
             panelpic5.SizeMode = PictureBoxSizeMode.Zoom;
             panelpic5.TabIndex = 5;
@@ -655,22 +700,22 @@
             Panel2pinkupdatedpreview.Controls.Add(picbox1);
             Panel2pinkupdatedpreview.Controls.Add(picbox2);
             Panel2pinkupdatedpreview.Controls.Add(label5);
-            Panel2pinkupdatedpreview.CustomizableEdges = customizableEdges50;
+            Panel2pinkupdatedpreview.CustomizableEdges = customizableEdges235;
             Panel2pinkupdatedpreview.FillColor = Color.MistyRose;
             Panel2pinkupdatedpreview.Location = new Point(859, 230);
             Panel2pinkupdatedpreview.Name = "Panel2pinkupdatedpreview";
-            Panel2pinkupdatedpreview.ShadowDecoration.CustomizableEdges = customizableEdges51;
+            Panel2pinkupdatedpreview.ShadowDecoration.CustomizableEdges = customizableEdges236;
             Panel2pinkupdatedpreview.Size = new Size(365, 629);
             Panel2pinkupdatedpreview.TabIndex = 18;
             // 
             // picbox3
             // 
-            picbox3.CustomizableEdges = customizableEdges40;
-            picbox3.Image = (Image)resources.GetObject("picbox3.Image");
+            picbox3.CustomizableEdges = customizableEdges225;
+            picbox3.FillColor = Color.Transparent;
             picbox3.ImageRotate = 0F;
             picbox3.Location = new Point(233, 83);
             picbox3.Name = "picbox3";
-            picbox3.ShadowDecoration.CustomizableEdges = customizableEdges41;
+            picbox3.ShadowDecoration.CustomizableEdges = customizableEdges226;
             picbox3.Size = new Size(118, 136);
             picbox3.SizeMode = PictureBoxSizeMode.Zoom;
             picbox3.TabIndex = 5;
@@ -678,12 +723,12 @@
             // 
             // picbox5
             // 
-            picbox5.CustomizableEdges = customizableEdges42;
-            picbox5.Image = (Image)resources.GetObject("picbox5.Image");
+            picbox5.CustomizableEdges = customizableEdges227;
+            picbox5.FillColor = Color.Transparent;
             picbox5.ImageRotate = 0F;
             picbox5.Location = new Point(194, 372);
             picbox5.Name = "picbox5";
-            picbox5.ShadowDecoration.CustomizableEdges = customizableEdges43;
+            picbox5.ShadowDecoration.CustomizableEdges = customizableEdges228;
             picbox5.Size = new Size(157, 174);
             picbox5.SizeMode = PictureBoxSizeMode.Zoom;
             picbox5.TabIndex = 3;
@@ -691,12 +736,12 @@
             // 
             // picbox4
             // 
-            picbox4.CustomizableEdges = customizableEdges44;
-            picbox4.Image = (Image)resources.GetObject("picbox4.Image");
+            picbox4.CustomizableEdges = customizableEdges229;
+            picbox4.FillColor = Color.Transparent;
             picbox4.ImageRotate = 0F;
             picbox4.Location = new Point(206, 218);
             picbox4.Name = "picbox4";
-            picbox4.ShadowDecoration.CustomizableEdges = customizableEdges45;
+            picbox4.ShadowDecoration.CustomizableEdges = customizableEdges230;
             picbox4.Size = new Size(156, 210);
             picbox4.SizeMode = PictureBoxSizeMode.Zoom;
             picbox4.TabIndex = 4;
@@ -704,25 +749,25 @@
             // 
             // picbox1
             // 
-            picbox1.CustomizableEdges = customizableEdges46;
-            picbox1.Image = (Image)resources.GetObject("picbox1.Image");
+            picbox1.CustomizableEdges = customizableEdges231;
+            picbox1.FillColor = Color.Transparent;
             picbox1.ImageRotate = 0F;
-            picbox1.Location = new Point(34, 16);
+            picbox1.Location = new Point(34, 57);
             picbox1.Name = "picbox1";
-            picbox1.ShadowDecoration.CustomizableEdges = customizableEdges47;
-            picbox1.Size = new Size(213, 242);
+            picbox1.ShadowDecoration.CustomizableEdges = customizableEdges232;
+            picbox1.Size = new Size(213, 201);
             picbox1.SizeMode = PictureBoxSizeMode.Zoom;
             picbox1.TabIndex = 2;
             picbox1.TabStop = false;
             // 
             // picbox2
             // 
-            picbox2.CustomizableEdges = customizableEdges48;
-            picbox2.Image = (Image)resources.GetObject("picbox2.Image");
+            picbox2.CustomizableEdges = customizableEdges233;
+            picbox2.FillColor = Color.Transparent;
             picbox2.ImageRotate = 0F;
             picbox2.Location = new Point(8, 268);
             picbox2.Name = "picbox2";
-            picbox2.ShadowDecoration.CustomizableEdges = customizableEdges49;
+            picbox2.ShadowDecoration.CustomizableEdges = customizableEdges234;
             picbox2.Size = new Size(239, 346);
             picbox2.SizeMode = PictureBoxSizeMode.Zoom;
             picbox2.TabIndex = 1;
@@ -745,10 +790,10 @@
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(88, 26, 41);
-            panel1.Controls.Add(button6);
-            panel1.Controls.Add(button10);
+            panel1.Controls.Add(btnsettings);
+            panel1.Controls.Add(btnlogout);
+            panel1.Controls.Add(btnprofile);
             panel1.Controls.Add(label11);
-            panel1.Controls.Add(button7);
             panel1.Controls.Add(pictureBox1);
             panel1.Controls.Add(guna2PictureBox5);
             panel1.Location = new Point(0, 1);
@@ -756,35 +801,57 @@
             panel1.Size = new Size(213, 967);
             panel1.TabIndex = 41;
             // 
-            // button6
+            // btnsettings
             // 
-            button6.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button6.FlatStyle = FlatStyle.Flat;
-            button6.Font = new Font("Andalus", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button6.ForeColor = Color.White;
-            button6.ImageAlign = ContentAlignment.MiddleLeft;
-            button6.Location = new Point(53, 223);
-            button6.Name = "button6";
-            button6.Size = new Size(113, 46);
-            button6.TabIndex = 28;
-            button6.Text = "Profile";
-            button6.UseVisualStyleBackColor = true;
+            btnsettings.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btnsettings.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btnsettings.FlatStyle = FlatStyle.Flat;
+            btnsettings.Font = new Font("Andalus", 9F);
+            btnsettings.ForeColor = Color.White;
+            btnsettings.Image = (Image)resources.GetObject("btnsettings.Image");
+            btnsettings.ImageAlign = ContentAlignment.MiddleLeft;
+            btnsettings.Location = new Point(53, 842);
+            btnsettings.Name = "btnsettings";
+            btnsettings.Size = new Size(113, 50);
+            btnsettings.TabIndex = 30;
+            btnsettings.Text = "Settings";
+            btnsettings.TextAlign = ContentAlignment.MiddleRight;
+            btnsettings.UseVisualStyleBackColor = true;
+            btnsettings.Click += btnsettings_Click;
             // 
-            // button10
+            // btnlogout
             // 
-            button10.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button10.FlatStyle = FlatStyle.Flat;
-            button10.Font = new Font("Andalus", 9F);
-            button10.ForeColor = Color.White;
-            button10.Image = (Image)resources.GetObject("button10.Image");
-            button10.ImageAlign = ContentAlignment.MiddleLeft;
-            button10.Location = new Point(45, 836);
-            button10.Name = "button10";
-            button10.Size = new Size(113, 50);
-            button10.TabIndex = 9;
-            button10.Text = "Settings";
-            button10.TextAlign = ContentAlignment.MiddleRight;
-            button10.UseVisualStyleBackColor = true;
+            btnlogout.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btnlogout.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btnlogout.FlatStyle = FlatStyle.Flat;
+            btnlogout.Font = new Font("Andalus", 9F);
+            btnlogout.ForeColor = Color.White;
+            btnlogout.Image = (Image)resources.GetObject("btnlogout.Image");
+            btnlogout.ImageAlign = ContentAlignment.MiddleLeft;
+            btnlogout.Location = new Point(45, 898);
+            btnlogout.Name = "btnlogout";
+            btnlogout.Size = new Size(119, 50);
+            btnlogout.TabIndex = 29;
+            btnlogout.Text = "Logout";
+            btnlogout.TextAlign = ContentAlignment.MiddleRight;
+            btnlogout.UseVisualStyleBackColor = true;
+            btnlogout.Click += btnlogout_Click;
+            // 
+            // btnprofile
+            // 
+            btnprofile.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btnprofile.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btnprofile.FlatStyle = FlatStyle.Flat;
+            btnprofile.Font = new Font("Andalus", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnprofile.ForeColor = Color.White;
+            btnprofile.ImageAlign = ContentAlignment.MiddleLeft;
+            btnprofile.Location = new Point(51, 244);
+            btnprofile.Name = "btnprofile";
+            btnprofile.Size = new Size(113, 46);
+            btnprofile.TabIndex = 28;
+            btnprofile.Text = "Profile";
+            btnprofile.UseVisualStyleBackColor = true;
+            btnprofile.Click += btnprofile_Click;
             // 
             // label11
             // 
@@ -795,22 +862,6 @@
             label11.Size = new Size(183, 20);
             label11.TabIndex = 1;
             label11.Text = "_____________________________";
-            // 
-            // button7
-            // 
-            button7.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button7.FlatStyle = FlatStyle.Flat;
-            button7.Font = new Font("Andalus", 9F);
-            button7.ForeColor = Color.White;
-            button7.Image = (Image)resources.GetObject("button7.Image");
-            button7.ImageAlign = ContentAlignment.MiddleLeft;
-            button7.Location = new Point(45, 892);
-            button7.Name = "button7";
-            button7.Size = new Size(119, 50);
-            button7.TabIndex = 7;
-            button7.Text = "Logout";
-            button7.TextAlign = ContentAlignment.MiddleRight;
-            button7.UseVisualStyleBackColor = true;
             // 
             // pictureBox1
             // 
@@ -823,12 +874,12 @@
             // 
             // guna2PictureBox5
             // 
-            guna2PictureBox5.CustomizableEdges = customizableEdges52;
+            guna2PictureBox5.CustomizableEdges = customizableEdges237;
             guna2PictureBox5.Image = (Image)resources.GetObject("guna2PictureBox5.Image");
             guna2PictureBox5.ImageRotate = 0F;
             guna2PictureBox5.Location = new Point(45, 135);
             guna2PictureBox5.Name = "guna2PictureBox5";
-            guna2PictureBox5.ShadowDecoration.CustomizableEdges = customizableEdges53;
+            guna2PictureBox5.ShadowDecoration.CustomizableEdges = customizableEdges238;
             guna2PictureBox5.Size = new Size(121, 89);
             guna2PictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
             guna2PictureBox5.TabIndex = 23;
@@ -837,149 +888,206 @@
             // panel5
             // 
             panel5.BackColor = Color.FromArgb(88, 26, 41);
-            panel5.Controls.Add(guna2ImageButton1);
-            panel5.Controls.Add(button9);
-            panel5.Controls.Add(guna2CircleButton6);
-            panel5.Controls.Add(button5);
-            panel5.Controls.Add(button4);
-            panel5.Controls.Add(button1);
-            panel5.Controls.Add(button3);
-            panel5.Controls.Add(button2);
-            panel5.Location = new Point(209, 1);
+            panel5.Controls.Add(btnBell);
+            panel5.Controls.Add(btnfavorite_outfit);
+            panel5.Controls.Add(btnLan);
+            panel5.Controls.Add(btnsaved_outfit);
+            panel5.Controls.Add(btnfitcheck_analysis);
+            panel5.Controls.Add(btndashboard);
+            panel5.Controls.Add(btnoutfit_builder);
+            panel5.Controls.Add(btnwardrobe);
+            panel5.Location = new Point(211, 1);
             panel5.Name = "panel5";
-            panel5.Size = new Size(1305, 87);
+            panel5.Size = new Size(1317, 94);
             panel5.TabIndex = 42;
             // 
-            // guna2ImageButton1
+            // btnBell
             // 
-            guna2ImageButton1.BackgroundImageLayout = ImageLayout.Stretch;
-            guna2ImageButton1.CheckedState.ImageSize = new Size(64, 64);
-            guna2ImageButton1.HoverState.ImageSize = new Size(64, 64);
-            guna2ImageButton1.Image = (Image)resources.GetObject("guna2ImageButton1.Image");
-            guna2ImageButton1.ImageOffset = new Point(0, 0);
-            guna2ImageButton1.ImageRotate = 0F;
-            guna2ImageButton1.ImageSize = new Size(40, 40);
-            guna2ImageButton1.Location = new Point(1169, 32);
-            guna2ImageButton1.Name = "guna2ImageButton1";
-            guna2ImageButton1.PressedState.ImageSize = new Size(64, 64);
-            guna2ImageButton1.ShadowDecoration.CustomizableEdges = customizableEdges54;
-            guna2ImageButton1.Size = new Size(56, 30);
-            guna2ImageButton1.TabIndex = 26;
+            btnBell.BackgroundImageLayout = ImageLayout.Stretch;
+            btnBell.CheckedState.ImageSize = new Size(64, 64);
+            btnBell.HoverState.ImageSize = new Size(64, 64);
+            btnBell.Image = (Image)resources.GetObject("btnBell.Image");
+            btnBell.ImageOffset = new Point(0, 0);
+            btnBell.ImageRotate = 0F;
+            btnBell.ImageSize = new Size(40, 40);
+            btnBell.Location = new Point(1169, 32);
+            btnBell.Name = "btnBell";
+            btnBell.PressedState.ImageSize = new Size(64, 64);
+            btnBell.ShadowDecoration.CustomizableEdges = customizableEdges239;
+            btnBell.Size = new Size(56, 30);
+            btnBell.TabIndex = 26;
+            btnBell.Click += btnBell_Click;
             // 
-            // button9
+            // btnfavorite_outfit
             // 
-            button9.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button9.FlatStyle = FlatStyle.Flat;
-            button9.Font = new Font("Century Schoolbook", 9F);
-            button9.ForeColor = Color.White;
-            button9.Image = (Image)resources.GetObject("button9.Image");
-            button9.ImageAlign = ContentAlignment.MiddleLeft;
-            button9.Location = new Point(842, 22);
-            button9.Name = "button9";
-            button9.Size = new Size(166, 50);
-            button9.TabIndex = 8;
-            button9.Text = "favorite outfits";
-            button9.TextAlign = ContentAlignment.MiddleRight;
-            button9.UseVisualStyleBackColor = true;
+            btnfavorite_outfit.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btnfavorite_outfit.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btnfavorite_outfit.FlatStyle = FlatStyle.Flat;
+            btnfavorite_outfit.Font = new Font("Century Schoolbook", 9F);
+            btnfavorite_outfit.ForeColor = Color.White;
+            btnfavorite_outfit.Image = (Image)resources.GetObject("btnfavorite_outfit.Image");
+            btnfavorite_outfit.ImageAlign = ContentAlignment.MiddleLeft;
+            btnfavorite_outfit.Location = new Point(842, 22);
+            btnfavorite_outfit.Name = "btnfavorite_outfit";
+            btnfavorite_outfit.Size = new Size(166, 50);
+            btnfavorite_outfit.TabIndex = 8;
+            btnfavorite_outfit.Text = "favorite outfits";
+            btnfavorite_outfit.TextAlign = ContentAlignment.MiddleRight;
+            btnfavorite_outfit.UseVisualStyleBackColor = true;
+            btnfavorite_outfit.Click += btnfavorite_outfit_Click;
             // 
-            // guna2CircleButton6
+            // btnLan
             // 
-            guna2CircleButton6.DisabledState.BorderColor = Color.DarkGray;
-            guna2CircleButton6.DisabledState.CustomBorderColor = Color.DarkGray;
-            guna2CircleButton6.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            guna2CircleButton6.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            guna2CircleButton6.FillColor = Color.MistyRose;
-            guna2CircleButton6.Font = new Font("Segoe UI", 4.20000029F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            guna2CircleButton6.ForeColor = Color.Black;
-            guna2CircleButton6.ImageSize = new Size(10, 10);
-            guna2CircleButton6.Location = new Point(1116, 32);
-            guna2CircleButton6.Name = "guna2CircleButton6";
-            guna2CircleButton6.ShadowDecoration.CustomizableEdges = customizableEdges55;
-            guna2CircleButton6.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
-            guna2CircleButton6.Size = new Size(35, 30);
-            guna2CircleButton6.TabIndex = 25;
-            guna2CircleButton6.Text = "EN";
+            btnLan.DisabledState.BorderColor = Color.DarkGray;
+            btnLan.DisabledState.CustomBorderColor = Color.DarkGray;
+            btnLan.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            btnLan.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            btnLan.FillColor = Color.MistyRose;
+            btnLan.Font = new Font("Segoe UI", 4.20000029F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLan.ForeColor = Color.Black;
+            btnLan.ImageSize = new Size(10, 10);
+            btnLan.Location = new Point(1116, 32);
+            btnLan.Name = "btnLan";
+            btnLan.ShadowDecoration.CustomizableEdges = customizableEdges240;
+            btnLan.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
+            btnLan.Size = new Size(35, 30);
+            btnLan.TabIndex = 25;
+            btnLan.Text = "EN";
+            btnLan.Click += btnLan_Click;
             // 
-            // button5
+            // btnsaved_outfit
             // 
-            button5.BackColor = Color.RosyBrown;
-            button5.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button5.FlatStyle = FlatStyle.Flat;
-            button5.Font = new Font("Andalus", 9F);
-            button5.ForeColor = Color.White;
-            button5.Image = (Image)resources.GetObject("button5.Image");
-            button5.ImageAlign = ContentAlignment.MiddleLeft;
-            button5.Location = new Point(677, 22);
-            button5.Name = "button5";
-            button5.Size = new Size(135, 50);
-            button5.TabIndex = 5;
-            button5.Text = "Saved Outfits";
-            button5.TextAlign = ContentAlignment.MiddleRight;
-            button5.UseVisualStyleBackColor = false;
+            btnsaved_outfit.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btnsaved_outfit.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btnsaved_outfit.FlatStyle = FlatStyle.Flat;
+            btnsaved_outfit.Font = new Font("Andalus", 9F);
+            btnsaved_outfit.ForeColor = Color.White;
+            btnsaved_outfit.Image = (Image)resources.GetObject("btnsaved_outfit.Image");
+            btnsaved_outfit.ImageAlign = ContentAlignment.MiddleLeft;
+            btnsaved_outfit.Location = new Point(677, 22);
+            btnsaved_outfit.Name = "btnsaved_outfit";
+            btnsaved_outfit.Size = new Size(135, 50);
+            btnsaved_outfit.TabIndex = 5;
+            btnsaved_outfit.Text = "Saved Outfits";
+            btnsaved_outfit.TextAlign = ContentAlignment.MiddleRight;
+            btnsaved_outfit.UseVisualStyleBackColor = true;
+            btnsaved_outfit.Click += btnsaved_outfit_Click;
             // 
-            // button4
+            // btnfitcheck_analysis
             // 
-            button4.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button4.FlatStyle = FlatStyle.Flat;
-            button4.Font = new Font("Andalus", 9F);
-            button4.ForeColor = Color.White;
-            button4.Image = (Image)resources.GetObject("button4.Image");
-            button4.ImageAlign = ContentAlignment.MiddleLeft;
-            button4.Location = new Point(479, 22);
-            button4.Name = "button4";
-            button4.Size = new Size(172, 50);
-            button4.TabIndex = 4;
-            button4.Text = "FitCheck Analysis";
-            button4.TextAlign = ContentAlignment.MiddleRight;
-            button4.UseVisualStyleBackColor = true;
+            btnfitcheck_analysis.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btnfitcheck_analysis.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btnfitcheck_analysis.FlatStyle = FlatStyle.Flat;
+            btnfitcheck_analysis.Font = new Font("Andalus", 9F);
+            btnfitcheck_analysis.ForeColor = Color.White;
+            btnfitcheck_analysis.Image = (Image)resources.GetObject("btnfitcheck_analysis.Image");
+            btnfitcheck_analysis.ImageAlign = ContentAlignment.MiddleLeft;
+            btnfitcheck_analysis.Location = new Point(479, 22);
+            btnfitcheck_analysis.Name = "btnfitcheck_analysis";
+            btnfitcheck_analysis.Size = new Size(172, 50);
+            btnfitcheck_analysis.TabIndex = 4;
+            btnfitcheck_analysis.Text = "FitCheck Analysis";
+            btnfitcheck_analysis.TextAlign = ContentAlignment.MiddleRight;
+            btnfitcheck_analysis.UseVisualStyleBackColor = true;
+            btnfitcheck_analysis.Click += btnfitcheck_analysis_Click;
             // 
-            // button1
+            // btndashboard
             // 
-            button1.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Andalus", 9F);
-            button1.ForeColor = Color.White;
-            button1.Image = (Image)resources.GetObject("button1.Image");
-            button1.ImageAlign = ContentAlignment.MiddleLeft;
-            button1.Location = new Point(9, 22);
-            button1.Name = "button1";
-            button1.Size = new Size(130, 50);
-            button1.TabIndex = 1;
-            button1.Text = "Dashboard";
-            button1.TextAlign = ContentAlignment.MiddleRight;
-            button1.UseVisualStyleBackColor = true;
+            btndashboard.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btndashboard.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btndashboard.FlatStyle = FlatStyle.Flat;
+            btndashboard.Font = new Font("Andalus", 9F);
+            btndashboard.ForeColor = Color.White;
+            btndashboard.Image = (Image)resources.GetObject("btndashboard.Image");
+            btndashboard.ImageAlign = ContentAlignment.MiddleLeft;
+            btndashboard.Location = new Point(9, 22);
+            btndashboard.Name = "btndashboard";
+            btndashboard.Size = new Size(130, 50);
+            btndashboard.TabIndex = 1;
+            btndashboard.Text = "Dashboard";
+            btndashboard.TextAlign = ContentAlignment.MiddleRight;
+            btndashboard.UseVisualStyleBackColor = true;
+            btndashboard.Click += btndashboard_Click;
             // 
-            // button3
+            // btnoutfit_builder
             // 
-            button3.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button3.FlatStyle = FlatStyle.Flat;
-            button3.Font = new Font("Andalus", 9F);
-            button3.ForeColor = Color.White;
-            button3.Image = (Image)resources.GetObject("button3.Image");
-            button3.ImageAlign = ContentAlignment.MiddleLeft;
-            button3.Location = new Point(314, 22);
-            button3.Name = "button3";
-            button3.Size = new Size(159, 50);
-            button3.TabIndex = 3;
-            button3.Text = "Outfit Builder";
-            button3.TextAlign = ContentAlignment.MiddleRight;
-            button3.UseVisualStyleBackColor = true;
+            btnoutfit_builder.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btnoutfit_builder.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btnoutfit_builder.FlatStyle = FlatStyle.Flat;
+            btnoutfit_builder.Font = new Font("Andalus", 9F);
+            btnoutfit_builder.ForeColor = Color.White;
+            btnoutfit_builder.Image = (Image)resources.GetObject("btnoutfit_builder.Image");
+            btnoutfit_builder.ImageAlign = ContentAlignment.MiddleLeft;
+            btnoutfit_builder.Location = new Point(314, 22);
+            btnoutfit_builder.Name = "btnoutfit_builder";
+            btnoutfit_builder.Size = new Size(159, 50);
+            btnoutfit_builder.TabIndex = 3;
+            btnoutfit_builder.Text = "Outfit Builder";
+            btnoutfit_builder.TextAlign = ContentAlignment.MiddleRight;
+            btnoutfit_builder.UseVisualStyleBackColor = true;
+            btnoutfit_builder.Click += btnoutfit_builder_Click;
             // 
-            // button2
+            // btnwardrobe
             // 
-            button2.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Andalus", 9F);
-            button2.ForeColor = Color.White;
-            button2.Image = (Image)resources.GetObject("button2.Image");
-            button2.ImageAlign = ContentAlignment.MiddleLeft;
-            button2.Location = new Point(145, 22);
-            button2.Name = "button2";
-            button2.Size = new Size(163, 50);
-            button2.TabIndex = 2;
-            button2.Text = "My Wardrobe";
-            button2.TextAlign = ContentAlignment.MiddleRight;
-            button2.UseVisualStyleBackColor = true;
+            btnwardrobe.FlatAppearance.BorderColor = Color.FromArgb(88, 26, 41);
+            btnwardrobe.FlatAppearance.MouseOverBackColor = Color.RosyBrown;
+            btnwardrobe.FlatStyle = FlatStyle.Flat;
+            btnwardrobe.Font = new Font("Andalus", 9F);
+            btnwardrobe.ForeColor = Color.White;
+            btnwardrobe.Image = (Image)resources.GetObject("btnwardrobe.Image");
+            btnwardrobe.ImageAlign = ContentAlignment.MiddleLeft;
+            btnwardrobe.Location = new Point(145, 22);
+            btnwardrobe.Name = "btnwardrobe";
+            btnwardrobe.Size = new Size(163, 50);
+            btnwardrobe.TabIndex = 2;
+            btnwardrobe.Text = "My Wardrobe";
+            btnwardrobe.TextAlign = ContentAlignment.MiddleRight;
+            btnwardrobe.UseVisualStyleBackColor = true;
+            btnwardrobe.Click += btnwardrobe_Click;
+            // 
+            // PanelNotifications
+            // 
+            PanelNotifications.BackColor = Color.Transparent;
+            PanelNotifications.BorderColor = Color.FromArgb(88, 21, 41);
+            PanelNotifications.BorderRadius = 15;
+            PanelNotifications.BorderThickness = 1;
+            PanelNotifications.Controls.Add(guna2Button4);
+            PanelNotifications.Controls.Add(flowNotifications);
+            PanelNotifications.CustomizableEdges = customizableEdges243;
+            PanelNotifications.FillColor = Color.RosyBrown;
+            PanelNotifications.Location = new Point(1185, 101);
+            PanelNotifications.Name = "PanelNotifications";
+            PanelNotifications.ShadowDecoration.CustomizableEdges = customizableEdges244;
+            PanelNotifications.Size = new Size(285, 267);
+            PanelNotifications.TabIndex = 51;
+            // 
+            // guna2Button4
+            // 
+            guna2Button4.CustomizableEdges = customizableEdges241;
+            guna2Button4.DisabledState.BorderColor = Color.DarkGray;
+            guna2Button4.DisabledState.CustomBorderColor = Color.DarkGray;
+            guna2Button4.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            guna2Button4.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            guna2Button4.FillColor = Color.Transparent;
+            guna2Button4.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            guna2Button4.ForeColor = Color.FromArgb(88, 21, 41);
+            guna2Button4.Location = new Point(660, 69);
+            guna2Button4.Name = "guna2Button4";
+            guna2Button4.ShadowDecoration.CustomizableEdges = customizableEdges242;
+            guna2Button4.Size = new Size(67, 49);
+            guna2Button4.TabIndex = 49;
+            guna2Button4.Text = ">";
+            // 
+            // flowNotifications
+            // 
+            flowNotifications.AutoScroll = true;
+            flowNotifications.Dock = DockStyle.Fill;
+            flowNotifications.FlowDirection = FlowDirection.TopDown;
+            flowNotifications.Location = new Point(0, 0);
+            flowNotifications.Name = "flowNotifications";
+            flowNotifications.Size = new Size(285, 267);
+            flowNotifications.TabIndex = 52;
+            flowNotifications.WrapContents = false;
             // 
             // EditOutfit
             // 
@@ -988,6 +1096,7 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1482, 963);
+            Controls.Add(PanelNotifications);
             Controls.Add(panel5);
             Controls.Add(panel1);
             Controls.Add(btnsave);
@@ -1023,6 +1132,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)guna2PictureBox5).EndInit();
             panel5.ResumeLayout(false);
+            PanelNotifications.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -1066,20 +1176,25 @@
         private Guna.UI2.WinForms.Guna2ComboBox Comboccasion;
         private Guna.UI2.WinForms.Guna2TextBox textboxoutfitname;
         private Panel panel1;
-        private Button button6;
-        private Button button10;
         private Label label11;
-        private Button button7;
         private PictureBox pictureBox1;
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox5;
+        private Label labelseason;
+        private Guna.UI2.WinForms.Guna2ComboBox Combseason;
         private Panel panel5;
-        private Guna.UI2.WinForms.Guna2ImageButton guna2ImageButton1;
-        private Button button9;
-        private Guna.UI2.WinForms.Guna2CircleButton guna2CircleButton6;
-        private Button button5;
-        private Button button4;
-        private Button button1;
-        private Button button3;
-        private Button button2;
+        private Guna.UI2.WinForms.Guna2ImageButton btnBell;
+        private Button btnfavorite_outfit;
+        private Guna.UI2.WinForms.Guna2CircleButton btnLan;
+        private Button btnsaved_outfit;
+        private Button btnfitcheck_analysis;
+        private Button btndashboard;
+        private Button btnoutfit_builder;
+        private Button btnwardrobe;
+        private Button btnprofile;
+        private Button btnsettings;
+        private Button btnlogout;
+        private Guna.UI2.WinForms.Guna2Panel PanelNotifications;
+        private Guna.UI2.WinForms.Guna2Button guna2Button4;
+        private FlowLayoutPanel flowNotifications;
     }
 }

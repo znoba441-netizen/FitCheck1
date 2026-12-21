@@ -1,6 +1,6 @@
 ﻿namespace FitCheck1
 {
-    partial class massage2
+    partial class ConfirmMessageForm
     {
         /// <summary>
         /// Required designer variable.
@@ -31,7 +31,7 @@
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(massage2));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ConfirmMessageForm));
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges5 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges6 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
@@ -115,7 +115,7 @@
             btnno.Text = "NO";
             btnno.Click += btnno_Click;
             // 
-            // massage2
+            // ConfirmMessageForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -126,8 +126,8 @@
             Controls.Add(picIcon2);
             Controls.Add(lblMessage2);
             Controls.Add(lblTitle2);
-            Name = "massage2";
-            Text = "massage2";
+            Name = "ConfirmMessageForm";
+            Text = "ConfirmMessageForm";
             ((System.ComponentModel.ISupportInitialize)picIcon2).EndInit();
             ResumeLayout(false);
             PerformLayout();

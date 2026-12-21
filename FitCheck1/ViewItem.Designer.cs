@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ViewItem));
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges7 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges8 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
@@ -70,8 +69,7 @@
             Picturebox.BackColor = Color.Transparent;
             Picturebox.BorderRadius = 6;
             Picturebox.CustomizableEdges = customizableEdges1;
-            Picturebox.FillColor = Color.Black;
-            Picturebox.Image = (Image)resources.GetObject("Picturebox.Image");
+            Picturebox.FillColor = Color.Transparent;
             Picturebox.ImageRotate = 0F;
             Picturebox.Location = new Point(23, 34);
             Picturebox.Name = "Picturebox";

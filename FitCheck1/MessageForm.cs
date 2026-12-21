@@ -8,14 +8,19 @@ using System.Windows.Forms;
 
 namespace FitCheck1
 {
-    public partial class massage : Form
+    // A custom message window with a title, a text and one OK button.
+    // It is used all over the application for success and information messages.
+    public partial class MessageForm : Form
     {
-        public massage()
+        // Default constructor (used by the Windows Forms designer)
+        public MessageForm()
         {
             InitializeComponent();
         }
 
-        public massage(string title, string message)
+        // Shows a message with the given title and text.
+        // Example: new MessageForm("Saved", "Your outfit has been saved").ShowDialog();
+        public MessageForm(string title, string message)
         {
             InitializeComponent();
 
@@ -23,34 +28,31 @@ namespace FitCheck1
             lblMessage.Text = message;
         }
 
+        // OK button: closes the message window
         private void guna2Button2_Click(object sender, EventArgs e)
         {
             this.Close();
         }
 
+        // Designer handlers (not used) - kept so the designer does not break
         private void label3_Click(object sender, EventArgs e)
         {
-
         }
 
         private void massage_Click(object sender, EventArgs e)
         {
-
         }
 
         private void picIcon_Click(object sender, EventArgs e)
         {
-
         }
 
         private void lblTitle_Click(object sender, EventArgs e)
         {
-
         }
 
         private void lblMessage_Click(object sender, EventArgs e)
         {
-
         }
     }
 }
